@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kekot Studio 2026</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: #191919;
+        background: #f5f5f5;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: #fff;
+      }
+      header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 24px;
+        border-bottom: 2px solid #ccc;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-weight: bold;
+        font-size: 16px;
+      }
+      .logo-box {
+        width: 26px;
+        height: 26px;
+        background: #2b6cb0;
+        border-radius: 4px;
+      }
+      nav ul {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        font-size: 14px;
+        color: #444;
+      }
+      
+      .hero{
+        padding: 40px 24px;
+        text-align: center;
+      }
+
+      .hero h1{
+        font-size: 32px;
+        margin-bottom: 20px;
+      }
+
+      .hero p{
+        font-size: 16px;
+        color: #666;
+        margin: 0 auto 20px auto;
+        line-height: 1.5;
+        max-width: 600px;
+      }
+
+        .btn{
+            display: inline-block;
+            padding: 10px 20px;
+            background: #2b6cb0;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .hero-image{
+            width: 100%;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            border: 2px dashed #999;
+        }
+
+        .services{
+            padding: 40px 24px;
+        }
+
+        .services h2{
+            font-size: 24px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .cards{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card{
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 4px;
+            text-align: center;
+            width: 200px;
+        }
+
+        .card-icon{
+            font-size: 32px;
+            color: #2b6cb0;
+            margin-bottom: 10px;
+        }
+
+        .card h3{
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .card-text{
+            font-size: 14px;
+            color: #666;
+        }
+
+        footer{
+            text-align: center;
+            padding: 20px 0;
+            color: #666;
+            font-size: 14px;
+            border-top: 2px solid #ccc;
+        }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-box"></div>
+        <span>Kekot Studio</span>
+        </div>
+        <nav>
+          <ul>
+            <li>Home</li>
+            <li id="about">About</li>
+            <li>Contact</li>
+            <li>Services</li>
+          </ul>
+        </nav>
+      
+    </header>
+
+    <section class="hero">
+      <h1>We build simple websites that work</h1>
+      <p>
+        Kekot Studio is a web development company that specializes in creating
+        simple, user-friendly websites that are optimized for performance and
+        usability.
+      </p>
+
+      <a href="" class="btn">Get Started</a>
+      <div class="hero-image">Hero image placeholder</div>
+    </section>
+
+    <section class="services">
+      <h2>What we offer</h2>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">&#9679;</div>
+          <h3>Web Design</h3>
+          <p class="card-text">Clean layouts, build fast</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#9679;</div>
+          <h3>Web Design</h3>
+          <p class="card-text">Clean layouts, build fast</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#9679;</div>
+          <h3 class="card-title">Web Design</h3>
+          <p class="card-text">Clean layouts, build fast</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>Kekot Studio &copy; 2026. - build with HTML and CSS</footer>
+
+    </div>
+  </body>
+</html>
